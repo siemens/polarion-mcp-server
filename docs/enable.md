@@ -1,5 +1,5 @@
 <!--
-SPDX-FileCopyrightText: 2026 Siemens AG
+SPDX-FileCopyrightText: 2026 Siemens
 SPDX-License-Identifier: MIT
 -->
 
@@ -37,7 +37,7 @@ SPDX-License-Identifier: MIT
 ## Troubleshooting
 
 | Symptom | Likely cause |
-|---|---|
+| --- | --- |
 | `404` on `/polarion/mcp/` | Polarion older than 2612, or Polarion not restarted after the change |
 | A page saying the server is disabled | `com.siemens.polarion.mcp.enabled` missing or `false` |
 | `401` from your client | Missing or expired personal access token, or header not sent |

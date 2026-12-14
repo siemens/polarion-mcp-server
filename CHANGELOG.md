@@ -1,5 +1,5 @@
 <!--
-SPDX-FileCopyrightText: 2026 Siemens AG
+SPDX-FileCopyrightText: 2026 Siemens
 SPDX-License-Identifier: MIT
 -->
 
@@ -11,6 +11,6 @@ All notable changes to this project are documented in this file. The format foll
 
 ### Added
 
-- README describing the official Polarion MCP server and how to connect to it
+- README describing the official Polarion MCP server: quick start, tools, example workflows, admin notes and troubleshooting
 - Instructions to enable the server in Polarion
-- Configuration examples for generic MCP clients, VS Code, Claude Code and Cursor
+- Installation guides for VS Code, GitHub Copilot CLI, Claude Code, Claude Desktop, Cursor, OpenAI Codex, Gemini CLI, Windsurf and other MCP clients
