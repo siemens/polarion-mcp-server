@@ -62,6 +62,7 @@ With the Polarion MCP server you can:
    | Cursor | `~/.cursor/mcp.json` with `url` and `headers` | [Cursor](docs/installation-guides/install-cursor.md) |
    | OpenAI Codex | `codex mcp add polarion --url <url> --bearer-token-env-var POLARION_TOKEN` | [Codex](docs/installation-guides/install-codex.md) |
    | Gemini CLI | `~/.gemini/settings.json` with `httpUrl` and `headers` | [Gemini CLI](docs/installation-guides/install-gemini-cli.md) |
+   | OpenCode | `opencode.json` with a `remote` server and `headers` | [OpenCode](docs/installation-guides/install-opencode.md) |
    | Windsurf | `mcp_config.json` with `serverUrl` and `headers` | [Windsurf](docs/installation-guides/install-windsurf.md) |
    | Any other MCP client | Streamable HTTP URL plus `Authorization` header | [Other clients](docs/installation-guides/install-other-clients.md) |
 

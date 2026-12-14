@@ -19,6 +19,7 @@ Choose the guide for your AI client. All of them connect to the same endpoint:
 | Cursor | [install-cursor.md](install-cursor.md) | Environment variable |
 | OpenAI Codex | [install-codex.md](install-codex.md) | Environment variable |
 | Gemini CLI | [install-gemini-cli.md](install-gemini-cli.md) | Environment variable |
+| OpenCode | [install-opencode.md](install-opencode.md) | Environment variable |
 | Windsurf | [install-windsurf.md](install-windsurf.md) | In the config file (no variables) |
 | Other MCP clients | [install-other-clients.md](install-other-clients.md) | Depends on the client |
 

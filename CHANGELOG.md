@@ -13,4 +13,4 @@ All notable changes to this project are documented in this file. The format foll
 
 - README describing the official Polarion MCP server: quick start, tools, example workflows, admin notes and troubleshooting
 - Instructions to enable the server in Polarion
-- Installation guides for VS Code, GitHub Copilot CLI, Claude Code, Claude Desktop, Cursor, OpenAI Codex, Gemini CLI, Windsurf and other MCP clients
+- Installation guides for VS Code, GitHub Copilot CLI, Claude Code, Claude Desktop, Cursor, OpenAI Codex, Gemini CLI, OpenCode, Windsurf and other MCP clients
