@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "polarion": {
+      "type": "http",
+      "url": "https://<your-polarion-server>/polarion/mcp/",
+      "headers": {
+        "Authorization": "Bearer ${POLARION_TOKEN}"
+      }
+    }
+  }
+}
