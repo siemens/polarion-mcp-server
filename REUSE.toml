@@ -1,0 +1,6 @@
+version = 1
+
+[[annotations]]
+path = [".github/workflows/*.yml", ".github/dependabot.yml", ".markdownlint.yaml", ".alint.yml", ".gitignore"]
+SPDX-FileCopyrightText = "2026 Siemens"
+SPDX-License-Identifier = "MIT"
