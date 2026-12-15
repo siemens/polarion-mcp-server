@@ -18,7 +18,7 @@ jobs:
       - name: REUSE compliance
         uses: fsfe/reuse-action@v5
       - name: Markdown lint
-        uses: DavidAnson/markdownlint-cli2-action@v19
+        uses: DavidAnson/markdownlint-cli2-action@v25
         with:
           globs: "**/*.md"
       - name: Secret scan
